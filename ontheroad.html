@@ -1,0 +1,210 @@
+<!DOCTYPE html><html class="light" lang="it"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-container": "#e0dee9",
+                    "surface-dim": "#dadadb",
+                    "background": "#f9f9fa",
+                    "primary-fixed": "#e5e2e1",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed-dim": "#cac6c4",
+                    "inverse-on-surface": "#f0f1f2",
+                    "primary-container": "#1c1b1b",
+                    "on-surface-variant": "#444748",
+                    "inverse-primary": "#c8c6c5",
+                    "surface-container-low": "#f3f3f4",
+                    "on-background": "#1a1c1d",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "surface-container-highest": "#e2e2e3",
+                    "tertiary": "#000000",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#484645",
+                    "on-primary-fixed-variant": "#474746",
+                    "on-primary-fixed": "#1c1b1b",
+                    "error": "#ba1a1a",
+                    "on-secondary-fixed-variant": "#46464f",
+                    "tertiary-fixed": "#e6e2df",
+                    "tertiary-container": "#1c1b1a",
+                    "surface-container": "#eeeeef",
+                    "on-secondary": "#ffffff",
+                    "inverse-surface": "#2f3132",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-container": "#868381",
+                    "primary": "#000000",
+                    "on-surface": "#1a1c1d",
+                    "on-secondary-container": "#62626b",
+                    "on-tertiary-fixed": "#1c1b1a",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#5e5e67",
+                    "outline": "#747878",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed": "#1a1b23",
+                    "on-primary-container": "#858383",
+                    "secondary-fixed": "#e3e1ec",
+                    "surface-tint": "#5f5e5e",
+                    "surface": "#f9f9fa",
+                    "surface-variant": "#e2e2e3",
+                    "on-error": "#ffffff",
+                    "outline-variant": "#c4c7c7",
+                    "secondary-fixed-dim": "#c7c5d0",
+                    "surface-container-high": "#e8e8e9",
+                    "surface-bright": "#f9f9fa"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "20px",
+                    "gutter": "24px",
+                    "base": "8px",
+                    "margin-desktop": "64px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "headline-lg": ["Newsreader"],
+                    "headline-xl": ["Newsreader"],
+                    "label-caps": ["Inter"],
+                    "body-sm": ["Inter"],
+                    "headline-lg-mobile": ["Newsreader"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "500"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-sm": ["14px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased">
+<!-- Header Navigation Shell -->
+<header class="bg-surface border-b border-outline-variant fixed top-0 left-0 right-0 z-50">
+<nav class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="font-headline-lg text-headline-lg font-semibold text-primary">Lipari Federico</div>
+<div class="hidden md:flex gap-8">
+<a class="text-secondary hover:text-primary transition-colors duration-200 font-body-md" href="#">Esperienze</a>
+<a class="text-secondary hover:text-primary transition-colors duration-200 font-body-md" href="#">Profilo</a>
+<a class="text-secondary hover:text-primary transition-colors duration-200 font-body-md" href="#">Contatti</a>
+</div>
+<div class="flex items-center gap-4">
+<a href="index.html" class="border px-6 py-2 rounded-full text-primary font-label-caps hover:bg-surface-container-low transition-colors duration-200 active:scale-95 bg-black text-white border-black inline-block">
+                    Torna alla Home
+                </a>
+</div>
+</nav>
+</header>
+<main class="pt-32 pb-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Hero Section -->
+<section class="mb-16">
+<div class="relative w-full aspect-[21/9] rounded-lg overflow-hidden bg-surface-container-low border border-outline-variant mb-8">
+<img alt="Ragazzi on the Road Hero" class="w-full h-full object-cover" data-alt="A cinematic, high-quality photograph of an emergency vehicle's bright blue sirens and reflective surfaces at dusk. The lighting is crisp and sophisticated, capturing the metallic textures of a modern ambulance or fire truck against a clean, minimalist urban backdrop. The color palette is dominated by professional greys, deep blacks, and sharp blue accents, echoing a high-end tech aesthetic. The overall mood is focused, authoritative, and civic-minded." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwMOtIHE9DgVvHhEcYkWAopILdXKT1knccz1kdIFo7wqhjzxt7tI0UznP4UTenV3nT7oWMQzB2CFrRtiOnYpuxpcYha_KaGk1WFlguuxlFRDgYZLLM7B2qabeLjKrTGeLKW8kXwMIwEqRszDN_1iQTKn9CtQHNn4otj2EDZ80XXmSBxDxAU6ry_dRdqSVq8_VLlL8SF2F0DeTvlixBVRo4xx3eTri57af4FNa9_Ecftv4GUbLo6RLCnkD_2G0s4Ks5rrIW2R0FF4-Z">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-8 md:p-12">
+<h1 class="text-white font-headline-xl text-headline-xl md:text-headline-xl leading-none">Ragazzi on the Road</h1>
+</div>
+</div>
+<div class="inline-block bg-surface-container-high px-4 py-2 rounded-full mb-6">
+<span class="text-primary font-label-caps uppercase tracking-widest">Esperienza Formativa • Protezione Civile</span>
+</div>
+</section>
+<!-- Bento Content Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Descrizione Estesa -->
+<div class="md:col-span-8 bg-surface-container-low border border-outline-variant p-8 md:p-10 rounded-lg">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">Descrizione Estesa</h2>
+<div class="space-y-6 text-secondary font-body-md">
+<p class="">Il progetto "Ragazzi on the Road" mi ha permesso di immergermi profondamente nelle realtà operative dei servizi di emergenza e della protezione civile nel territorio bergamasco. Attraverso una serie di incontri mirati e attività sul campo, ho potuto osservare da vicino la complessità e l'efficienza della macchina del soccorso.</p>
+<p class="">A <span class="text-primary font-semibold">Onore e Clusone</span>, ho partecipato a sessioni teoriche e pratiche cruciali per comprendere la logistica dietro la sicurezza pubblica. Le esercitazioni antincendio a <span class="text-primary font-semibold">Rovetta</span> sono state particolarmente formative, mettendomi a confronto con scenari realistici di intervento rapido.</p>
+<p class="">La visita alla caserma di <span class="text-primary font-semibold">Gazzaniga</span> ha rappresentato il culmine dell'esperienza, permettendomi di dialogare con i professionisti che quotidianamente garantiscono la sicurezza dei cittadini, analizzando le attrezzature e i protocolli di comunicazione utilizzati durante le criticità.</p>
+</div>
+</div>
+<!-- Quote / Personal Growth Card -->
+<div class="md:col-span-4 bg-primary text-on-primary p-8 md:p-10 rounded-lg flex flex-col justify-center items-start">
+<span class="material-symbols-outlined text-4xl mb-6 opacity-50" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+<p class="font-headline-lg italic leading-tight mb-8">
+                    "Questa esperienza mi ha insegnato la tempestività e la responsabilità civile, dandomi una visione reale del lavoro sotto pressione."
+                </p>
+<div class="mt-auto">
+<p class="font-label-caps text-on-primary-container tracking-widest uppercase">Crescita Personale</p>
+<p class="font-body-sm opacity-80">Riflessione post-esperienza</p>
+</div>
+</div>
+<!-- Secondary Image Grid -->
+<div class="md:col-span-4 h-80 rounded-lg overflow-hidden border border-outline-variant bg-surface-container">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="A minimalist architectural shot of a modern fire station with clean concrete lines and bright red doors. The lighting is bright and even, emphasizing the high-contrast professional aesthetic of the facility. The scene is devoid of clutter, focusing on the precision and readiness of emergency services. The color scheme is strictly black, white, and a signature emergency red." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9gbh93T41PTnLzn_LmShn_Ptq0g6rW2aDQ95X5mb7jYqzVO7ROs4qDMfPKsMxJgVFZBprdiWVqA0IqhdRj2gTIvLQe7BtCuaaIaLIOoJHshx_YkWh4rWagszKBipFBsIYMSpsortQbkR_DZ45f9e6M3gxgxeSJqx5R_05yfHOsoyk4rFdkqPsoz1VFjJ3pljDMt7RkAH2vdqKHokS68GZFWldjpP0PKrdDdAJsLRcKGdUp1bONUon4boinvDaVBUs0NcA6UnYqJ5O">
+</div>
+<!-- Learning Outcomes -->
+<div class="md:col-span-8 bg-surface-container-low border border-outline-variant p-8 md:p-10 rounded-lg">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-8">Cosa ho imparato</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-12 h-12 bg-primary text-white flex items-center justify-center rounded-full">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">diversity_3</span>
+</div>
+<div>
+<h3 class="font-body-md font-bold text-primary mb-2">Cooperazione</h3>
+<p class="text-secondary text-body-sm">Sinergia fondamentale tra istituzioni e cittadini per la tutela del bene comune.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-12 h-12 bg-primary text-white flex items-center justify-center rounded-full">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">local_fire_department</span>
+</div>
+<div>
+<h3 class="font-body-md font-bold text-primary mb-2">Sicurezza Antincendio</h3>
+<p class="text-secondary text-body-sm">Tecniche di prevenzione e gestione del rischio fuoco in contesti boschivi e urbani.</p>
+</div>
+</div>
+<div class="flex gap-4 md:col-span-2">
+<div class="flex-shrink-0 w-12 h-12 bg-primary text-white flex items-center justify-center rounded-full">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">emergency</span>
+</div>
+<div>
+<h3 class="font-body-md font-bold text-primary mb-2">Gestione Emergenza</h3>
+<p class="text-secondary text-body-sm">Mantenere la lucidità e seguire catene di comando precise durante situazioni ad alto stress emotivo e fisico.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-outline-variant w-full py-12">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto gap-gutter">
+<div class="font-headline-lg text-headline-lg text-primary">Lipari Federico</div>
+<p class="text-secondary font-body-sm text-center md:text-left">
+                Lipari Federico - Portfolio PCTO - Maturità 2025
+            </p>
+<div class="flex gap-6">
+<a class="text-secondary hover:text-primary transition-colors duration-200 font-label-caps" href="#">LinkedIn</a>
+<a class="text-secondary hover:text-primary transition-colors duration-200 font-label-caps" href="#">GitHub</a>
+<a class="text-secondary hover:text-primary transition-colors duration-200 font-label-caps" href="#">Contatti</a>
+</div>
+</div>
+</footer>
+
+
+</body></html>

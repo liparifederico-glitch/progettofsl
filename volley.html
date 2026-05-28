@@ -1,0 +1,215 @@
+<!DOCTYPE html><html class="light" lang="it"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-container": "#e0dee9",
+                    "surface-dim": "#dadadb",
+                    "background": "#f9f9fa",
+                    "primary-fixed": "#e5e2e1",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed-dim": "#cac6c4",
+                    "inverse-on-surface": "#f0f1f2",
+                    "primary-container": "#1c1b1b",
+                    "on-surface-variant": "#444748",
+                    "inverse-primary": "#c8c6c5",
+                    "surface-container-low": "#f3f3f4",
+                    "on-background": "#1a1c1d",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "surface-container-highest": "#e2e2e3",
+                    "tertiary": "#000000",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#484645",
+                    "on-primary-fixed-variant": "#474746",
+                    "on-primary-fixed": "#1c1b1b",
+                    "error": "#ba1a1a",
+                    "on-secondary-fixed-variant": "#46464f",
+                    "tertiary-fixed": "#e6e2df",
+                    "tertiary-container": "#1c1b1a",
+                    "surface-container": "#eeeeef",
+                    "on-secondary": "#ffffff",
+                    "inverse-surface": "#2f3132",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-container": "#868381",
+                    "primary": "#000000",
+                    "on-surface": "#1a1c1d",
+                    "on-secondary-container": "#62626b",
+                    "on-tertiary-fixed": "#1c1b1a",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#5e5e67",
+                    "outline": "#747878",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed": "#1a1b23",
+                    "on-primary-container": "#858383",
+                    "secondary-fixed": "#e3e1ec",
+                    "surface-tint": "#5f5e5e",
+                    "surface": "#f9f9fa",
+                    "surface-variant": "#e2e2e3",
+                    "on-error": "#ffffff",
+                    "outline-variant": "#c4c7c7",
+                    "secondary-fixed-dim": "#c7c5d0",
+                    "surface-container-high": "#e8e8e9",
+                    "surface-bright": "#f9f9fa"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "20px",
+                    "gutter": "24px",
+                    "base": "8px",
+                    "margin-desktop": "64px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "headline-lg": ["Newsreader"],
+                    "headline-xl": ["Newsreader"],
+                    "label-caps": ["Inter"],
+                    "body-sm": ["Inter"],
+                    "headline-lg-mobile": ["Newsreader"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "500"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-sm": ["14px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { background-color: #f9f9fa; color: #1a1c1d; }
+        .bento-card { background-color: #f4f4f5; border: 1px solid #e4e4e7; border-radius: 1rem; padding: 24px; }
+        .pill-button-primary { background-color: #161616; color: white; border-radius: 9999px; padding: 12px 24px; transition: opacity 0.2s; }
+        .pill-button-secondary { border: 1px solid #e4e4e7; border-radius: 9999px; padding: 12px 24px; transition: background-color 0.2s; }
+        .pill-button-secondary:hover { background-color: #f4f4f5; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="font-body-md text-body-md">
+<!-- TopNavBar -->
+<nav class="bg-surface border-b border-outline-variant fixed top-0 w-full z-50">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="font-headline-lg text-headline-lg font-semibold text-primary">Lipari Federico</div>
+<div class="hidden md:flex gap-8">
+<a class="text-secondary hover:text-primary transition-colors duration-200 font-body-md" href="#">Esperienze</a>
+<a class="text-secondary hover:text-primary transition-colors duration-200 font-body-md" href="#">Profilo</a>
+<a class="text-secondary hover:text-primary transition-colors duration-200 font-body-md" href="#">Contatti</a>
+</div>
+<div class="flex items-center gap-4">
+
+<a href="index.html" class="border px-6 py-2 rounded-full text-primary font-label-caps hover:bg-surface-container-low transition-colors duration-200 active:scale-95 bg-black text-white border-black inline-block">
+                    Torna alla Home
+                </a>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Hero Section -->
+<header class="mb-16">
+<div class="relative w-full aspect-[21/9] md:aspect-[25/9] overflow-hidden rounded-lg mb-8">
+<img alt="Volleyball Court" class="w-full h-full object-cover grayscale-[20%]" data-alt="A cinematic, low-angle shot of a polished indoor volleyball court floor with sharp white boundary lines. The lighting is dramatic and editorial, with soft overhead spotlights creating a high-contrast modern environment. The color palette is dominated by neutral greys and crisp whites, reflecting a sophisticated tech aesthetic. The composition emphasizes the clean geometry and professional scale of the sports arena." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSnRrJmA4D54hWqvYxmzUZK3A7sy0wWXqNaNDIpenHcWrqkuiMtTNWGOMHxMnNa4b1yLN7zZkrjoXyhMarO84H5jVIVsZIZBGcSApFDjDiG1OaMr7_UGspqWlgJT-Yr3IwDiHHUcfld6n1UKzUMCkqMi_eRQRdQzX5DdlOFLSKGWHhMHk4gaKZwb6BTr2Un08w-D3ldvjHe0utexnkj6NUMfj0XDWfQhJbzcwBWul5gGFcgflTT30qU47eoDjEprDWStDdeq3KNFTG">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-8 md:p-12">
+<h1 class="text-white font-headline-xl text-headline-xl max-w-3xl">Special Team Unificato Volley Bergamo</h1>
+</div>
+</div>
+<div class="flex flex-wrap gap-3">
+<span class="bg-[#E4E4E7] px-4 py-1 rounded-full font-label-caps text-label-caps text-tertiary">SOCIAL IMPACT</span>
+<span class="bg-[#E4E4E7] px-4 py-1 rounded-full font-label-caps text-label-caps text-tertiary">PCTO 2024/25</span>
+<span class="bg-[#E4E4E7] px-4 py-1 rounded-full font-label-caps text-label-caps text-tertiary">INCLUSION</span>
+</div>
+</header>
+<!-- Bento Content Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Main Description -->
+<div class="md:col-span-8 bento-card flex flex-col justify-center">
+<h2 class="font-headline-lg text-headline-lg mb-6 text-primary">Descrizione Estesa</h2>
+<p class="text-on-surface-variant font-body-md mb-4">
+                    Il progetto "Special Team Unificato Volley Bergamo" rappresenta un'iniziativa d'avanguardia nel panorama sportivo locale, focalizzata sull'integrazione di atleti con disabilità intellettiva attraverso la pallavolo. Non si tratta solo di sport, ma di un ecosistema di supporto che mira a potenziare l'autonomia e le capacità relazionali di ogni partecipante.
+                </p>
+<p class="text-on-surface-variant font-body-md">
+                    Durante il percorso di PCTO, ho avuto l'opportunità di osservare come l'allenamento diventi uno strumento di crescita collettiva, dove il gesto tecnico si fonde con il supporto reciproco, creando un ambiente in cui la diversità è il vero valore aggiunto della squadra.
+                </p>
+</div>
+<!-- Side Visual -->
+<div class="md:col-span-4 h-full">
+<div class="bento-card h-full p-0 overflow-hidden min-h-[300px]">
+<img alt="Volleyball Detail" class="w-full h-full object-cover" data-alt="A high-quality close-up of a professional volleyball resting on the hardwood floor of a modern gym. The shot uses shallow depth of field to focus on the texture of the ball against the blurred geometric background of the court. The lighting is crisp and cool, highlighting the minimalist and prestigious sports environment. The image maintains a monochromatic and clean aesthetic consistent with high-end editorial design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_g64dnqNusLFAp-N7pBkwWbIRWSg3yuN4qeGj2mudvI1Yc0R6rgwtISF1lJLCzVWKnFQxl0SuFLOrnvMxx9j2SaapWIYFUY3xyQic_-SnKCg1AKY9vBdM_SaGO6eKn49euVcHrzvjM4gWECTR2d7D6ptPz2VmVVJ82cM0i3Gf411QHlJgN4tEYzqU80N4El476OyuZl-KIlffnohwBXmVGXMd2QfMQPj_QxhcSPCtuHC4JZ9O9lEx3Da5OYrmlF_XuIRN6UsVpT6l">
+</div>
+</div>
+<!-- Reflection Quote -->
+<div class="md:col-span-4 bento-card flex flex-col items-start justify-center bg-primary text-white">
+<span class="material-symbols-outlined text-4xl mb-4">format_quote</span>
+<h3 class="font-headline-lg text-headline-lg mb-4 leading-tight italic">"Lo sport ha il potere di cambiare il mondo e di unire le persone come poche altre cose riescono a fare."</h3>
+<p class="font-label-caps text-label-caps opacity-70">Nelson Mandela</p>
+</div>
+<!-- Extended Reflection -->
+<div class="md:col-span-8 bento-card">
+<h2 class="font-headline-lg text-headline-lg mb-6 text-primary">Riflessione: L'Empatia come Linguaggio</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+<div>
+<h4 class="font-semibold text-primary mb-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-base">diversity_3</span>
+                            Barriere Sociali
+                        </h4>
+<p class="text-on-surface-variant font-body-md">
+                            Lo sport agisce come un catalizzatore universale, rompendo barriere che spesso sembrano insormontabili nella vita quotidiana. Sul campo, l'unico linguaggio che conta è quello dell'intesa e del gioco di squadra.
+                        </p>
+</div>
+<div>
+<h4 class="font-semibold text-primary mb-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-base">forum</span>
+                            Comunicazione Empatica
+                        </h4>
+<p class="text-on-surface-variant font-body-md">
+                            L'impatto dell'empatia nella comunicazione è stato l'aspetto più formativo. Imparare a modulare il proprio approccio per incontrare le necessità dell'altro ha trasformato il modo in cui percepisco il concetto di leadership.
+                        </p>
+</div>
+</div>
+</div>
+<!-- Bottom Visual Gallery -->
+<div class="md:col-span-12 grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="bento-card p-0 overflow-hidden h-64">
+<img alt="Gym Interior" class="w-full h-full object-cover" data-alt="A bright, minimalist interior shot of a contemporary sports facility. Large windows let in diffused morning light, illuminating the clean architectural lines of the space. The color palette is white, zinc grey, and black, evoking a sense of calm and professional focus. This setting represents the sophisticated environment of the athletic center." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuosRB8EV7y_hLZaA_VJaXLabKFc3qCoAY8UFGGkatGU2WMRrKfDKheHSOC_ZKQB8KMCHns7aJW_dhz30TuQL4YC4weEhV4IiLzWm_4mdXNov3jpjp8reN-umJij8ZeVpqgaBt69caNE9RV6X820yZpkwIMoba_X91VbNarZEd9CETizQXf2QFZnFkhjkalA-Y_BseGr8UmhI_UEVoNY45BaZeOeqmBbATku_wgumtLRPIOyuWatC1oN8YOzrZICK7_PC_aGZXd2d8">
+</div>
+<div class="bento-card p-0 overflow-hidden h-64">
+<img alt="Team Spirit" class="w-full h-full object-cover" data-alt="An abstract action shot of athletes' hands meeting in a huddle, showcasing unity and team spirit. The image is captured with a high-speed shutter, freezing the movement in a sharp, professional style. The lighting is high-key with soft shadows, focusing on the human connection and collaborative energy of the team sports context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVZj4k2zk6NpG3cQYDUt0fiBoJzTiR--zwY6AVuZxhek_AAwzWL_QQYarClkpgMZV_iK54ur04uOoVhK9SxD4qct-wuiLrOz3Pjmyu9CattKj7qNkB7UVVx5jm0K3Xys0JlTfxowLa0NFZUOdMnljCkkqS8WPDtH8m6LFdqDhkXAtHUdBnsjyMMniBLjqpRCjv9A8j1XU_rhsfk-mTbO0gDBQx45zhnhaLXarBWUe8OdA5zqAyBbAaypobV9kqW0Hjc2-iBaAYXYbI">
+</div>
+<div class="bento-card p-0 overflow-hidden h-64">
+<img alt="Court Detail" class="w-full h-full object-cover" data-alt="A minimalist overhead view of a running track or sports surface showing high-contrast textures of modern athletic materials. The geometric lines of the court meet the soft daylight, creating a clean and architectural composition. The image uses a palette of grey and black to emphasize the high-end software and editorial design aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAH5mVzSTwzj1ZTTmRc3YJLs0a2Pt5OwnaP2Eiff7Ta7ytNOSM9RsxnBbXn6-8nLTkSPJYkGacvxfWgeTiFNio8n882Q0VKfJn8OVTkDv1Zu5f3_9-SHPtJ-SNvQvmubNERCTLIwHpjRvdY7bzGMJRf4mpnKQ-t_heqZXPg6aiD6cxq8jlNPCo384sSOD0oLi7OtAFQRgN_L8hjfG155V-FtfmiU6j4KNLzl0DM-Ntwz9PbxZX6SXkNeVG6bJNTeFxahK7HGFYOpFWu">
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-outline-variant w-full py-12">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto gap-gutter">
+<div class="flex flex-col items-center md:items-start">
+<div class="font-headline-lg text-headline-lg text-primary mb-2">Lipari Federico</div>
+<p class="text-secondary font-body-sm">Portfolio PCTO - Maturità 2025</p>
+</div>
+<div class="flex gap-8">
+<a class="text-secondary hover:text-primary transition-colors duration-200 font-label-caps text-label-caps" href="#">LinkedIn</a>
+<a class="text-secondary hover:text-primary transition-colors duration-200 font-label-caps text-label-caps" href="#">GitHub</a>
+<a class="text-secondary hover:text-primary transition-colors duration-200 font-label-caps text-label-caps" href="#">Contatti</a>
+</div>
+</div>
+</footer>
+
+
+</body></html>
